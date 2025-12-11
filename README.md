@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Command Gateway (Backend) — FastAPI
 
 ## Requirements
@@ -48,3 +49,6 @@ pytest -q
 - This project mocks execution (does not run shell commands).
 - The `create_with_key` route is convenient for development; remove or change behavior before production.
 - To move to Postgres: change `DATABASE_URL` in `.env` and add `psycopg2-binary` to requirements.
+=======
+# Unbound-Hackathon---Backend
+>>>>>>> e3ae743d7108ebda08809595e6c9bbfec6196748
